@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio - Davin Naldo Setiawan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #f4f6fb;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4f46e5, #6366f1);
+            color: white;
+            padding: 40px 0;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        header .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            opacity: 0.7;
+        }
+
+        section {
+            padding: 70px 0;
+        }
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        /* ABOUT */
+        .about-content {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            line-height: 1.7;
+        }
+
+        /* SKILLS */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+        .skill-item {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: 0.3s;
+        }
+        .skill-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+        .skill-item h3 {
+            margin-bottom: 10px;
+            color: #4f46e5;
+        }
+
+        /* EXPERIENCE */
+        .experience-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        .exp-item {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+        .exp-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+        .exp-item h3 {
+            margin-bottom: 10px;
+            color: #4f46e5;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #111827;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 style="font-weight: 700; font-size: 28px;">Davin Naldo Setiawan</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">Tentang Saya</a></li>
+                    <li><a href="#skills">Keahlian</a></li>
+                    <li><a href="#experience">Pengalaman</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>👤 Tentang Saya</h2>
+            <div class="about-content">
+                <p>Halo! Saya <b>Davin Naldo Setiawan</b>, seorang siswa kelas 11 jurusan <b>Teknik Jaringan Komputer dan Telekomunikasi (TJKT)</b> dari SMK Islamic Village.</p>
+                <p>Saya lahir pada 4 November 2008 di Bogor, Jawa Barat. Saya memiliki minat besar dalam komputer dan teknologi, mampu multitasking, cepat beradaptasi, dan selalu antusias mempelajari hal-hal baru.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>🛠 Keahlian</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3>Multitasking</h3>
+                    <p>Mengelola banyak tugas secara efisien.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Leadership</h3>
+                    <p>Mampu memimpin dan mengatur kerja tim.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Problem Solving</h3>
+                    <p>Menganalisis masalah dan membuat solusi efektif.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Interpersonal</h3>
+                    <p>Keterampilan komunikasi dan kerja sama tim yang baik.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2>🚀 Pengalaman</h2>
+            <div class="experience-list">
+                <div class="exp-item">
+                    <h3>Merakit PC</h3>
+                    <p>Memilih, memasang, dan mengkonfigurasi komponen komputer.</p>
+                </div>
+                <div class="exp-item">
+                    <h3>Simulasi Router</h3>
+                    <p>Memiliki pengalaman dasar konfigurasi jaringan menggunakan software simulasi.</p>
+                </div>
+                <div class="exp-item">
+                    <h3>Web Designing</h3>
+                    <p>Membuat layout web menggunakan HTML & CSS.</p>
+                </div>
+                <div class="exp-item">
+                    <h3>Menginstal Windows 10</h3>
+                    <p>Melakukan instalasi sistem operasi dan driver.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2024 Davin Naldo Setiawan • Portofolio</p>
+    </footer>
+
+</body>
+</html>
